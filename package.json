@@ -1,0 +1,26 @@
+{
+  "name": "green-tech-hub",
+  "version": "1.0.0",
+  "description": "A website connecting environmental technology solutions.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "npm run build-css",
+    "build-css": "tailwindcss build src/css/styles.css -o src/css/output.css"
+  },
+  "keywords": [
+    "environment",
+    "technology",
+    "sustainability",
+    "green",
+    "hub"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "tailwindcss": "^2.2.19"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
