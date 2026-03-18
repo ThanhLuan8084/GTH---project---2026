@@ -1,0 +1,11 @@
+Issue Type,Summary,Description,Epic Link,Priority,Status,Labels,Assignee
+Epic,Foundation & Infrastructure,Thiết lập môi trường phát triển và cấu trúc Git,,High,To Do,foundation,
+Epic,Web Interface (Frontend),Xây dựng giao diện Landing Page,,High,To Do,frontend,
+Epic,Source Control Management,Quản lý phiên bản và đồng bộ mã nguồn lên Cloud,,Medium,To Do,scm,
+Story,Là một khách truy cập, tôi muốn xem các giải pháp công nghệ xanh để hiểu về giá trị của dự án.,Tạo phần Solutions trên Landing Page,Web Interface (Frontend),Medium,To Do,solutions,
+Story,Là một đối tác tiềm năng, tôi muốn để lại thông tin liên hệ để nhận tư vấn.,Thiết kế và triển khai Contact Form để thu thập liên hệ,Web Interface (Frontend),High,To Do,contact-form,
+Task,Thiết kế Form liên hệ (Họ tên, Email, Lời nhắn),Thiết kế UI cho form liên hệ,Là một đối tác tiềm năng,Low,To Do,design,
+Task,Viết mã Validation cho Form (Kiểm tra định dạng Email),Client-side validation + hỗ trợ Unicode,Là một đối tác tiềm năng,Medium,To Do,frontend,
+Sub-task,Tích hợp CSS cho trạng thái Success/Error của Form,Style success/error states for form inputs,Viết mã Validation cho Form (Kiểm tra định dạng Email),Low,To Do,style,
+Bug,Form liên hệ không nhận được ký tự tiếng Việt,Kiểm tra encoding và xử lý Unicode,Web Interface (Frontend),High,To Do,bug,
+Risk,Xung đột mã nguồn khi Merge,Thiết lập quy trình PR và code review để giảm xung đột,,High,To Do,risk,
